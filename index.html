@@ -26,7 +26,7 @@ footer{width:min(100%,666px);border-top:1px solid #65adff33;margin-top:18px;padd
 <h1>Konfirmasi <span>Usia Anda</span></h1>
 <p class="intro">Halaman tujuan ini hanya diperuntukkan bagi pengunjung berusia 18 tahun ke atas. Silakan pastikan usia Anda sebelum melanjutkan.</p>
 <nav class="links"><a href="#" onclick="info('Syarat & Ketentuan');return false">Syarat &amp; Ketentuan</a><a href="#" onclick="info('Kebijakan Privasi');return false">Kebijakan Privasi</a></nav>
-<div class="actions"><a class="yes" href="https://matubata.pages.dev/" style="display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;min-height:46px">Ya, saya berusia 18 tahun ke atas&nbsp; →</a><button type="button" class="no" onclick="denyAge()">Tidak, saya belum berusia 18 tahun</button></div>
+<div class="actions"><a class="yes" href="https://matubata.pages.dev/" style="display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;min-height:46px">Ya, saya berusia 18 tahun ke atas&nbsp; →</a><a class="no" href="https://shopee.co.id/" style="display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;min-height:46px">Tidak, saya belum berusia 18 tahun</a></div>
 <div id="msg" role="status"></div>
 <footer><span>© 2026 · Verifikasi akses</span><strong>KHUSUS PENGUNJUNG 18+</strong></footer>
 </main><script>
@@ -37,10 +37,6 @@ function showMessage(text) {
 }
 function info(title) {
   showMessage(title + ': halaman informasi ini perlu diisi oleh pengelola website.');
-}
-function denyAge() {
-  sessionStorage.removeItem('age_confirmed');
-  showMessage('Akses tidak dapat dilanjutkan bagi pengunjung yang berusia di bawah 18 tahun.');
 }
 </script>
 </body>
